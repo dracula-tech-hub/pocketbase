@@ -1,4 +1,8 @@
+<<<<<<<< HEAD:ui/dist/assets/RealtimeApiDocs-092b510e.js
 import{S as re,i as ae,s as be,N as ue,C as P,e as u,w as y,b as a,c as te,f as p,g as t,h as I,m as ne,x as pe,t as ie,a as le,o as n,d as ce,R as me,p as de}from"./index-d58d12b2.js";import{S as fe}from"./SdkTabs-b184730f.js";function $e(o){var B,U,W,A,H,L,T,q,M,N,j,J;let i,m,l=o[0].name+"",b,d,h,f,_,$,k,c,S,v,w,R,C,g,E,r,D;return c=new fe({props:{js:`
+========
+import{S as re,i as ae,s as be,N as ue,C as P,e as u,w as y,b as a,c as te,f as p,g as t,h as I,m as ne,x as pe,t as ie,a as le,o as n,d as ce,R as me,p as de}from"./index-f865402a.js";import{S as fe}from"./SdkTabs-20c77fba.js";function $e(o){var B,U,W,A,H,L,T,q,M,N,j,J;let i,m,l=o[0].name+"",b,d,h,f,_,$,k,c,S,v,w,R,C,g,E,r,D;return c=new fe({props:{js:`
+>>>>>>>> master:ui/dist/assets/RealtimeApiDocs-845525b7.js
         import PocketBase from 'pocketbase';
 
         const pb = new PocketBase('${o[1]}');
